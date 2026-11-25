@@ -109,10 +109,10 @@ LIBFFI_PACKAGE_SHA256SUM='81e879c094cc5ec3186c48510c6385ac6b3e866192e8bc71a35245
 LIBFFI_PACKAGE_NAME='libffi-3.8.1.tar.gz'
 LIBFFI_PACKAGE_EXTRACTED_DIR='libffi-3.8.1'
 
-ZSTD_PACKAGE_URL='https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-1.5.7.tar.gz'
-ZSTD_PACKAGE_SHA256SUM='eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3'
-ZSTD_PACKAGE_NAME='zstd-1.5.7.tar.gz'
-ZSTD_PACKAGE_EXTRACTED_DIR='zstd-1.5.7'
+ZSTD_PACKAGE_URL='https://github.com/meta/zstd/releases/download/v1.6.0/zstd-1.6.0.tar.gz'
+ZSTD_PACKAGE_SHA256SUM='2ba599ae2a257976278e7e71e998433a387bfd18aa7b78678229fd5d84f5e9b8'
+ZSTD_PACKAGE_NAME='zstd-1.6.0.tar.gz'
+ZSTD_PACKAGE_EXTRACTED_DIR='zstd-1.6.0'
 
 BZIP2_PACKAGE_URL='https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz'
 BZIP2_PACKAGE_SHA256SUM='ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269'
@@ -139,10 +139,10 @@ SQLITE_PACKAGE_SHA256SUM='926ef8d3eab93fbf6e06011901273eec076b25594a4e1cdadd50c9
 SQLITE_PACKAGE_NAME='sqlite-autoconf-3540100.tar.gz'
 SQLITE_PACKAGE_EXTRACTED_DIR='sqlite-autoconf-3540100'
 
-EXPAT_PACKAGE_URL='https://github.com/libexpat/libexpat/releases/download/R_2_10_0/expat-2.10.0.tar.gz'
-EXPRT_PACKAGE_SHA256SUM='5466a341f9c692ef7a958a6881311be597f8e1ce345984cf78414f54793dea4c'
-EXPAT_PACKAGE_NAME='expat-2.10.0.tar.gz'
-EXPAT_PACKAGE_EXTRACTED_DIR='expat-2.10.0'
+EXPAT_PACKAGE_URL='https://github.com/libexpat/libexpat/releases/download/R_2_11_0/expat-2.11.0.tar.gz'
+EXPRT_PACKAGE_SHA256SUM='b3e3fcbb629e4d357a9cc0af5b146b85959bcf1cefe87e529d2c0a9234be737f'
+EXPAT_PACKAGE_NAME='expat-2.11.0.tar.gz'
+EXPAT_PACKAGE_EXTRACTED_DIR='expat-2.11.0'
 
 GETTEXT_PACKAGE_URL='https://ftpmirror.gnu.org/gettext/gettext-1.0.tar.xz'
 GETTEXT_PACKAGE_SHA256SUM='71132a3fb71e68245b8f2ac4e9e97137d3e5c02f415636eb508ae607bc01add7'
