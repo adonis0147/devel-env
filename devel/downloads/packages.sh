@@ -104,10 +104,10 @@ READLINE_PACKAGE_SHA256SUM='fe5383204467828cd495ee8d1d3c037a7eba1389c22bc6a041f6
 READLINE_PACKAGE_NAME='readline-8.3.tar.gz'
 READLINE_PACKAGE_EXTRACTED_DIR='readline-8.3'
 
-LIBFFI_PACKAGE_URL='https://github.com/libffi/libffi/releases/download/v3.8.1/libffi-3.8.1.tar.gz'
-LIBFFI_PACKAGE_SHA256SUM='81e879c094cc5ec3186c48510c6385ac6b3e866192e8bc71a35245703757ee40'
-LIBFFI_PACKAGE_NAME='libffi-3.8.1.tar.gz'
-LIBFFI_PACKAGE_EXTRACTED_DIR='libffi-3.8.1'
+LIBFFI_PACKAGE_URL='https://github.com/libffi/libffi/releases/download/v3.8.2/libffi-3.8.2.tar.gz'
+LIBFFI_PACKAGE_SHA256SUM='a699fda2b090c4b46cb79cf60c4dacfce480eb05742c0de66acf3af174a47f92'
+LIBFFI_PACKAGE_NAME='libffi-3.8.2.tar.gz'
+LIBFFI_PACKAGE_EXTRACTED_DIR='libffi-3.8.2'
 
 ZSTD_PACKAGE_URL='https://github.com/meta/zstd/releases/download/v1.6.0/zstd-1.6.0.tar.gz'
 ZSTD_PACKAGE_SHA256SUM='2ba599ae2a257976278e7e71e998433a387bfd18aa7b78678229fd5d84f5e9b8'
