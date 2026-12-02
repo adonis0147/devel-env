@@ -119,10 +119,10 @@ BZIP2_PACKAGE_SHA256SUM='ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682c
 BZIP2_PACKAGE_NAME='bzip2-1.0.8.tar.gz'
 BZIP2_PACKAGE_EXTRACTED_DIR='bzip2-1.0.8'
 
-OPENSSL_PACKAGE_URL='https://github.com/openssl/openssl/releases/download/openssl-4.1.0/openssl-4.1.0.tar.gz'
-OPENSSL_PACKAGE_SHA256SUM='50c17baf54cb008f6ce42d50deb4b28050a1aad711636cabd4b241c7e90cc2fd'
-OPENSSL_PACKAGE_NAME='openssl-4.1.0.tar.gz'
-OPENSSL_PACKAGE_EXTRACTED_DIR='openssl-4.1.0'
+OPENSSL_PACKAGE_URL='https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz'
+OPENSSL_PACKAGE_SHA256SUM='cb6a1080edd2f71fd0cf785d57df479fe67998aa166151f407cb50e50db8fc62'
+OPENSSL_PACKAGE_NAME='openssl-4.1.1.tar.gz'
+OPENSSL_PACKAGE_EXTRACTED_DIR='openssl-4.1.1'
 
 CURL_PACKAGE_URL='https://curl.se/download/curl-8.23.0.tar.gz'
 CURL_PACKAGE_SHA256SUM='e3de77cfa6367083c776a26647fc9f633b538c06c3baa73d931a252ac8f72b49'
@@ -214,16 +214,16 @@ SWIG_PACKAGE_SHA256SUM='7fec50b27deddab5455a9633780b6341eddfb96215a7619e93a76eb2
 SWIG_PACKAGE_NAME='swig-4.5.1.tar.gz'
 SWIG_PACKAGE_EXTRACTED_DIR='swig-4.5.1'
 
-LLVM_PACKAGE_URL='https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.6/llvm-project-23.1.6.src.tar.xz'
-LLVM_PACKAGE_SHA256SUM='d3b86ab29cfb4445a6652e5c2642ccc75e04e38084dde3701d323320f35a31da'
-LLVM_PACKAGE_NAME='llvm-project-23.1.6.src.tar.xz'
-LLVM_PACKAGE_EXTRACTED_DIR='llvm-project-23.1.6.src'
+LLVM_PACKAGE_URL='https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/llvm-project-23.1.7.src.tar.xz'
+LLVM_PACKAGE_SHA256SUM='dad1251bcc0b96000c6dc68097b571b7de9794cb77c30c0adbd35d297de6923c'
+LLVM_PACKAGE_NAME='llvm-project-23.1.7.src.tar.xz'
+LLVM_PACKAGE_EXTRACTED_DIR='llvm-project-23.1.7.src'
 
-NEOVIM_PACKAGE_URL="https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-${ARCH/aarch64/arm64}.tar.gz"
+NEOVIM_PACKAGE_URL="https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-${ARCH/aarch64/arm64}.tar.gz"
 if [[ "${ARCH}" == 'x86_64' ]]; then
-	NEOVIM_PACKAGE_SHA256SUM='474430d53e6264f6d6dd18db42d6dc9df3a1b56ca9e88a325bbf860e1a811d87'
+	NEOVIM_PACKAGE_SHA256SUM='bb488a65a18b75c4bf35f128ac91b962eab845ba0e89685f33609b70f6090a12'
 else
-	NEOVIM_PACKAGE_SHA256SUM='8f1f64a0bdb97247034038c3823c6cbad5bdf9ecd5751b85494b71c3ee04c815'
+	NEOVIM_PACKAGE_SHA256SUM='30a7b798b35426f6d3197c6b780f6f3860125c14f8cc12d10df1d43e60aee4eb'
 fi
 NEOVIM_PACKAGE_NAME="nvim-linux-${ARCH/aarch64/arm64}.tar.gz"
 
