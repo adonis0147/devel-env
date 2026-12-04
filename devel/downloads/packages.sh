@@ -13,10 +13,10 @@ MAKE_PACKAGE_SHA256SUM='dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb
 MAKE_PACKAGE_NAME='make-4.4.1.tar.gz'
 MAKE_PACKAGE_EXTRACTED_DIR='make-4.4.1'
 
-XZ_PACKAGE_URL='https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz'
-XZ_PACKAGE_SHA256SUM='0014c7886930454fe8bd4228665b51af55eeae560ea135c9c4cd33f55b2591d9'
-XZ_PACKAGE_NAME='xz-5.8.4.tar.gz'
-XZ_PACKAGE_EXTRACTED_DIR='xz-5.8.4'
+XZ_PACKAGE_URL='https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz'
+XZ_PACKAGE_SHA256SUM='7393bd41ebac79c9817547f27b599a55db5574978f5902453f5a9e6665fec789'
+XZ_PACKAGE_NAME='xz-5.8.5.tar.gz'
+XZ_PACKAGE_EXTRACTED_DIR='xz-5.8.5'
 
 PATCHELF_PACKAGE_URL="https://github.com/NixOS/patchelf/releases/download/0.19.3/patchelf-0.19.3-${ARCH}.tar.gz"
 if [[ "${ARCH}" == 'x86_64' ]]; then
@@ -104,10 +104,10 @@ READLINE_PACKAGE_SHA256SUM='fe5383204467828cd495ee8d1d3c037a7eba1389c22bc6a041f6
 READLINE_PACKAGE_NAME='readline-8.3.tar.gz'
 READLINE_PACKAGE_EXTRACTED_DIR='readline-8.3'
 
-LIBFFI_PACKAGE_URL='https://github.com/libffi/libffi/releases/download/v3.8.2/libffi-3.8.2.tar.gz'
-LIBFFI_PACKAGE_SHA256SUM='a699fda2b090c4b46cb79cf60c4dacfce480eb05742c0de66acf3af174a47f92'
-LIBFFI_PACKAGE_NAME='libffi-3.8.2.tar.gz'
-LIBFFI_PACKAGE_EXTRACTED_DIR='libffi-3.8.2'
+LIBFFI_PACKAGE_URL='https://github.com/libffi/libffi/releases/download/v3.8.3/libffi-3.8.3.tar.gz'
+LIBFFI_PACKAGE_SHA256SUM='ec4eced49619165c5a18a66b00a0a501250e74eb1b0e7b6547c8beabf95a98e2'
+LIBFFI_PACKAGE_NAME='libffi-3.8.3.tar.gz'
+LIBFFI_PACKAGE_EXTRACTED_DIR='libffi-3.8.3'
 
 ZSTD_PACKAGE_URL='https://github.com/meta/zstd/releases/download/v1.6.0/zstd-1.6.0.tar.gz'
 ZSTD_PACKAGE_SHA256SUM='2ba599ae2a257976278e7e71e998433a387bfd18aa7b78678229fd5d84f5e9b8'
