@@ -77,7 +77,7 @@ PKG_CONFIG_PACKAGE_EXTRACTED_DIR='pkg-config-0.29.2'
 
 CMAKE_PACKAGE_URL="https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-${ARCH}.tar.gz"
 if [[ "${ARCH}" == 'x86_64' ]]; then
-	CMAKE_PACKAGE_SHA256SUM='a8bd024fc1356f031ccaa39d991cb90a2cde8abcb323a4e98da856560e0432ce'
+	CMAKE_PACKAGE_SHA256SUM='83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
 elif [[ "${ARCH}" == 'aarch64' ]]; then
 	CMAKE_PACKAGE_SHA256SUM='3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
 fi
