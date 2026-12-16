@@ -214,10 +214,10 @@ SWIG_PACKAGE_SHA256SUM='7fec50b27deddab5455a9633780b6341eddfb96215a7619e93a76eb2
 SWIG_PACKAGE_NAME='swig-4.5.1.tar.gz'
 SWIG_PACKAGE_EXTRACTED_DIR='swig-4.5.1'
 
-LLVM_PACKAGE_URL='https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/llvm-project-23.1.7.src.tar.xz'
-LLVM_PACKAGE_SHA256SUM='dad1251bcc0b96000c6dc68097b571b7de9794cb77c30c0adbd35d297de6923c'
-LLVM_PACKAGE_NAME='llvm-project-23.1.7.src.tar.xz'
-LLVM_PACKAGE_EXTRACTED_DIR='llvm-project-23.1.7.src'
+LLVM_PACKAGE_URL='https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.8/llvm-project-23.1.8.src.tar.xz'
+LLVM_PACKAGE_SHA256SUM='3c29e3e3f31b01df916fabbbf3590bb1901e6e88f96daa1891f9722a33916433'
+LLVM_PACKAGE_NAME='llvm-project-23.1.8.src.tar.xz'
+LLVM_PACKAGE_EXTRACTED_DIR='llvm-project-23.1.8.src'
 
 NEOVIM_PACKAGE_URL="https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-linux-${ARCH/aarch64/arm64}.tar.gz"
 if [[ "${ARCH}" == 'x86_64' ]]; then
