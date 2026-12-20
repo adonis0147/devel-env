@@ -75,14 +75,14 @@ PKG_CONFIG_PACKAGE_SHA256SUM='6fc69c01688c9458a57eb9a1664c9aba372ccda420a02bf442
 PKG_CONFIG_PACKAGE_NAME='pkg-config-0.29.2.tar.gz'
 PKG_CONFIG_PACKAGE_EXTRACTED_DIR='pkg-config-0.29.2'
 
-CMAKE_PACKAGE_URL="https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-${ARCH}.tar.gz"
+CMAKE_PACKAGE_URL="https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-${ARCH}.tar.gz"
 if [[ "${ARCH}" == 'x86_64' ]]; then
-	CMAKE_PACKAGE_SHA256SUM='83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+	CMAKE_PACKAGE_SHA256SUM='0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 elif [[ "${ARCH}" == 'aarch64' ]]; then
-	CMAKE_PACKAGE_SHA256SUM='3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+	CMAKE_PACKAGE_SHA256SUM='293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 fi
-CMAKE_PACKAGE_NAME="cmake-4.5.1-linux-${ARCH}.tar.gz"
-CMAKE_PACKAGE_EXTRACTED_DIR="cmake-4.5.1-linux-${ARCH}"
+CMAKE_PACKAGE_NAME="cmake-4.5.2-linux-${ARCH}.tar.gz"
+CMAKE_PACKAGE_EXTRACTED_DIR="cmake-4.5.2-linux-${ARCH}"
 
 NINJA_PACKAGE_URL='https://github.com/ninja-build/ninja/archive/refs/tags/v1.13.2.tar.gz'
 NINJA_PACKAGE_SHA256SUM='974d6b2f4eeefa25625d34da3cb36bdcebe7fbce40f4c16ac0835fd1c0cbae17'
@@ -227,7 +227,7 @@ else
 fi
 NEOVIM_PACKAGE_NAME="nvim-linux-${ARCH/aarch64/arm64}.tar.gz"
 
-ZSH_PACKAGE_URL='https://downloads.sourceforge.net/project/zsh/zsh/5.9.2/zsh-5.9.2.tar.xz'
-ZSH_PACKAGE_SHA256SUM='36fa734374b44783582cec09bcd67822e2f992c779ec1624ab5596df078d2f81'
-ZSH_PACKAGE_NAME='zsh-5.9.2.tar.xz'
-ZSH_PACKAGE_EXTRACTED_DIR='zsh-5.9.2'
+ZSH_PACKAGE_URL='https://downloads.sourceforge.net/project/zsh/zsh/5.9.3/zsh-5.9.3.tar.xz'
+ZSH_PACKAGE_SHA256SUM='460a07591097aab196da8befad6941e9495bd8412d1470e2fc3fac6b74d40c26'
+ZSH_PACKAGE_NAME='zsh-5.9.3.tar.xz'
+ZSH_PACKAGE_EXTRACTED_DIR='zsh-5.9.3'
