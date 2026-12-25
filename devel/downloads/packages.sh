@@ -41,14 +41,14 @@ ZLIB_PACKAGE_SHA256SUM='4331355048e286908260fdbeaa0b8cf75ceaf2907c75855a093a6487
 ZLIB_PACKAGE_NAME='zlib-1.4.tar.gz'
 ZLIB_PACKAGE_EXTRACTED_DIR='zlib-1.4'
 
-RUST_PACKAGE_URL="https://static.rust-lang.org/dist/rust-1.100.1-${ARCH}-unknown-linux-gnu.tar.xz"
+RUST_PACKAGE_URL="https://static.rust-lang.org/dist/rust-1.101.0-${ARCH}-unknown-linux-gnu.tar.xz"
 if [[ "${ARCH}" == 'x86_64' ]]; then
-	RUST_PACKAGE_SHA256SUM='cf0d1dc00dbccc0bc63ec0bdb3da8bafe3e969cb3fbfa36dc5e6205467a50fea'
+	RUST_PACKAGE_SHA256SUM='1ca5a637c974ee38f38baf6d2bc697d87dc9c221579982d00b44a179f67a8858'
 elif [[ "${ARCH}" == 'aarch64' ]]; then
-	RUST_PACKAGE_SHA256SUM='480fe52727ce7372f0b2597c24e462bb3f25d1dc534a05c3e003cf7254e69153'
+	RUST_PACKAGE_SHA256SUM='e220bb96590b2916669dc431dda267366907fdedfc5a9e6877cf47cb70e93d17'
 fi
-RUST_PACKAGE_NAME="rust-1.100.1-${ARCH}-unknown-linux-gnu.tar.xz"
-RUST_PACKAGE_EXTRACTED_DIR="rust-1.100.1-${ARCH}-unknown-linux-gnu"
+RUST_PACKAGE_NAME="rust-1.101.0-${ARCH}-unknown-linux-gnu.tar.xz"
+RUST_PACKAGE_EXTRACTED_DIR="rust-1.101.0-${ARCH}-unknown-linux-gnu"
 
 PERL_PACKAGE_URL='https://www.cpan.org/src/5.0/perl-5.44.0.tar.gz'
 PERL_PACKAGE_SHA256SUM='3b855066b92491cb40e86affb1ca57d1a388aa43e51b91c7806a32c2f65f96c3'
